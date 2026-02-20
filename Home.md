@@ -12,4 +12,3 @@
 8. Create signed tag and push to GitHub (`git tag -s vX.Y`).
 9. Confirm that CI completes successfully.
 10. Create a GitHub release and populate the release notes from `CHANGELOG`.
-11. Notify downstream package maintainers.

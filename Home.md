@@ -6,7 +6,7 @@
 2. Ensure all tests are passing (`pytest test.py`).
 3. Update program help in `README.md`.
 4. Update program version in `bcal.c`.
-5. Update date and version in the man page.
+5. Update date and version in the `bcal.1`.
 6. Update `CHANGELOG`.
 7. Commit the changes with commit message - `Prepare for release vX.Y`.
 8. Create signed tag and push to GitHub (`git tag -s vX.Y`).
